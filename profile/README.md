@@ -30,7 +30,7 @@ Products of our own and custom software of every kind: web apps, mobile apps, ga
 </p>
 <p align="center">
   <a href="https://vecthorproject.com/projects/solvibly/"><img src="./assets/solvibly.png" alt="Solvibly AI: read the balance sheet, spot the crisis early. In development." width="49%" /></a>
-  <a href="https://vecthorproject.com/projects/beneath-the-lions-mask/"><img src="./assets/lions-mask.png" alt="Beneath the Lion's Mask: a narrative horror RPG. In development, coming to Steam." width="49%" /></a>
+  <a href="https://vecthorproject.com/projects/beneath-the-lions-mask/"><img src="./assets/lions-mask.png" alt="Beneath the Lion's Mask: a narrative horror RPG of investigation set in Rome, 2016. In development, coming to Steam." width="49%" /></a>
 </p>
 
 | Project | What it is | Where |
